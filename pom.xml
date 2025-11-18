@@ -10,9 +10,9 @@
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>edu.campus.numerique.module.java</groupId>
-	<artifactId>license</artifactId>
+	<artifactId>vehicleRentalLicense</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>license</name>
+	<name>vehicleRentalLicense</name>
 	<description>Service de validation des permis de conduire</description>
 	<properties>
         <spring-cloud.version>2025.0.0</spring-cloud.version>
